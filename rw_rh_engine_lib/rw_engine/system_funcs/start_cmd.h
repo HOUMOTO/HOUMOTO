@@ -12,10 +12,11 @@ class SharedMemoryTaskQueue;
 class StartSystemCmdImpl
 {
   public:
+    StartSystemCmdImpl( SharedMemoryTaskQueue &task_queue );
     bool        Invoke( HWND window );
-    static void RegisterCallHandler();
+    static void RegisterCallHandler( SharedMemoryTaskQueue &task_queue );
 
   private:
-    SharedMemoryTaskQueue &mTaskQueue;
+    SharedMemoryTaskQueue &TaskQueue;
 };
 } // namespace rh::rw::engine
