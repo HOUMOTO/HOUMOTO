@@ -33,7 +33,7 @@ void SetAdapterIdTaskImpl( void *memory )
     auto         id = *reader.Read<uint32_t>();
     if ( !driver.GetDeviceState().SetCurrentAdapter( id ) )
     {
-        debug::DebugLogger::ErrorFmt( "Failed to select adapter #%n", id );
+        debug::DebugLogger::ErrorFmt( "Failed to select adapter #%i", id );
     }
 }
 
