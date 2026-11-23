@@ -3,7 +3,7 @@
 //
 #pragma once
 
-class BaseModelPipelines
+class BaseModelPipeline
 {
   public:
     static void Patch();
